@@ -22,3 +22,13 @@ s1="Rohit1"
 print(s1)
 print(s2)
 
+x = "G"
+def outer():
+    x = "E"
+    def inner():
+        global x
+        x = "M"
+    inner()
+    return x
+
+print(outer(), x)
